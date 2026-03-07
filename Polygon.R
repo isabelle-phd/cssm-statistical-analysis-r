@@ -42,12 +42,12 @@ scale_color_manual(values = c(
 ))+
 guides(color = guide_legend(ncol = 1))+
   scale_x_continuous(breaks = 0:11) +
-  theme_bw () +
   labs (
     x = "CSS",
     y = "Frequency",
     color = "Eras"
   ) +
+  theme_bw () +
     #organizing captions
   theme(
     legend.position = "right",
